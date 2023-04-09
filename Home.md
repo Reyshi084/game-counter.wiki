@@ -1,5 +1,5 @@
 # はじめに
-本アプリケーションは、YouTuberである[ぺんぺん様](https://www.youtube.com/@user-lc4nu3zg6i)がライブで使用する目的で作られた、[モンスターストライク](https://www.monster-strike.com/)のEX（エクストラステージ）周回専用のカウンターとなります。開発に必要な情報をここに随時記載します。
+本アプリケーションは、YouTuberである[ぺんぺん様](https://www.youtube.com/@user-lc4nu3zg6i)がライブで使用する目的で作られた、[モンスターストライク](https://www.monster-strike.com/)のEX（エクストラステージ）周回専用のカウンターとなります。開発に必要な情報をここに随時記載します。可読性の無いコードかと思いますが、随時リファクタリングを行いたいと思っています。ご容赦ください。
 
 # 使用言語
 - HTML5
@@ -22,5 +22,8 @@
 - `$ npm run build` : 上記の全てを順に行います。
 
 ＊必要に応じてスクリプトを追加していただいて構いません。
+
+# フォントについて
+- [Reggae One-Regular](https://github.com/fontworks-fonts/Reggae/blob/master/README-JP.md)というフォントを使用しています。SIL Open Font License Version 1.1に基づいて使用しています（しているつもりです）。.ttfファイルを適当なサブセット生成アプリを用いて必要な文字のみを抜き出したフォントファイルを使用しています。Webページで使用される文字については、font/subset.txtに記載されているとおりです。必要に応じて文字列を追加し、サブセット生成したのち、.ttfファイルを置き換えていただければと思います。
 
 
